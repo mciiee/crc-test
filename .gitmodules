@@ -1,3 +1,6 @@
 [submodule "frontend"]
 	path = frontend
 	url = git@github.com:mciiee/crc-frontend.git
+[submodule "backend/crc-py"]
+	path = backend/crc-py
+	url = git@github.com:mciiee/crc-py.git
