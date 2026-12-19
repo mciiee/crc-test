@@ -1,0 +1,46 @@
+[
+  {
+    "code": "MATH 510",
+    "Prerequisites": "MATH 361"
+  },
+  {
+    "code": "MATH 425",
+    "Prerequisites": "MATH 321 OR ECON 211"
+  },
+  {
+    "code": "MATH 407",
+    "Prerequisites": "(MATH 301 OR MATH 251) AND MATH 273"
+  },
+  {
+    "code": "MATH 301",
+    "Prerequisites": "MATH 273 AND MATH 251"
+  },
+  {
+    "code": "MATH 361",
+    "Prerequisites": "MATH 263 AND MATH 251"
+  },
+  {
+    "code": "MATH 321",
+    "Prerequisites": "MATH 162"
+  },
+  {
+    "code": "MATH 273",
+    "Prerequisites": "MATH 161 AND MATH 162"
+  },
+  {
+    "code": "MATH 263",
+    "Prerequisites": "MATH 162"
+  },
+  {
+    "code": "MATH 251",
+    "Prerequisites": "MATH 161"
+  },
+  {
+    "code": "MATH 162",
+    "Prerequisites": "MATH 161"
+  },
+  {
+    "code": "ECON 211",
+    "Prerequisites": "ECON 101 OR ECON 102"
+  }
+]
